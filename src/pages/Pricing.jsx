@@ -18,10 +18,9 @@ export default function Pricing() {
         <div className="container">
           <p className="eyebrow">定价与服务</p>
           <h1>长生存档 · 定价</h1>
-          <p className="section-desc">以下价格仅针对「长生存档」这一个服务。</p>
           <p className="section-desc">
-            以下套餐价格为占位，需根据数据量、导出难度与交付形式确认后填写。咨询费为固定的
-            <strong> ¥{CONTACT.consultPrice}/次</strong>，咨询不包含实际整理操作。
+            价格只对应长生存档这一项服务。套餐金额暂未定，要看你数据量、导出难度和交付形式；咨询费固定
+            <strong> ¥{CONTACT.consultPrice}/次</strong>，不含实际整理。
           </p>
         </div>
       </section>
@@ -34,8 +33,7 @@ export default function Pricing() {
               <span className="tag tag-hot">1 对 1 需求咨询</span>
               <h2>¥{CONTACT.consultPrice} <small>/ 次</small></h2>
               <p>
-                沟通你的数据类型、大致规模、官方导出可行性、希望的交付形式（目录结构、检索方式、备份介质等），
-                并给出对应报价与工作量预估。
+                聊清楚三件事：你的数据是什么类型、大概多大量、平台能不能导出；你希望最后拿到什么（目录结构、检索方式、备份介质）；以及这活要多少钱、要多久。
               </p>
               <ul className="check-list">
                 <li>确认 QQ 相册 / 说说、微信记录等数据是否可导出、能导出哪些字段。</li>
@@ -68,7 +66,7 @@ export default function Pricing() {
         <div className="container">
           <h2 className="section-title">按平台 / 数据类型的归档套餐</h2>
           <p className="section-desc">
-            价格待确认。最终报价取决于数据量、文件数量、是否需要视频处理、结构化字段与检索交付形式。
+            金额还没定。同一类数据，照片两千张和两万张不是一回事，含不含视频、要不要结构化字段，价格差很多。
           </p>
           <div className="card-grid pricing-grid">
             {PACKAGES.map((p) => (
@@ -80,10 +78,6 @@ export default function Pricing() {
               </article>
             ))}
           </div>
-          <p className="placeholder-note">
-            说明：本页不展示未经确认的具体金额、案例、数据量或成功率；确认定价后可直接替换
-            <code>src/data/content.js</code> 中的占位文本。
-          </p>
         </div>
       </section>
 
@@ -92,8 +86,7 @@ export default function Pricing() {
         <div className="container">
           <h2 className="section-title">存储介质选购建议</h2>
           <p className="section-desc">
-            以下仅为选型建议，不展示实时价格、不绑定具体商品。点击「京东搜索」可自行比价；
-            购买前请核对容量、接口、质保与评价。
+            只给选型建议，不挂商品、不标实时价。点「京东搜索」自己比价，下单前核对容量、接口和质保。
           </p>
           <div className="table-wrap">
             <table className="media-table">

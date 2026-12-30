@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <strong>长生</strong>
-            <p>长生科技 · 为普通人的数字生活提供长期服务。数据由你本人通过官方渠道导出，我们不代登录、不托管密码。</p>
+            <p>做个人数字资料的整理、归档和检索。数据由你本人从平台导出，我们不代登录，也不要你的密码。</p>
           </div>
           <div className="footer-links">
             <strong>页面</strong>

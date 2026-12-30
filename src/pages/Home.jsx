@@ -9,22 +9,22 @@ export default function Home() {
       <section className="hero">
         <div className="container hero-inner">
           <p className="eyebrow">长生科技</p>
-          <h1>把普通人的数字生活，长期地照顾好。</h1>
+          <h1>你的数据归你，我们只负责整理。</h1>
           <p className="hero-sub">
-            第一个服务「长生存档」：把你散在 QQ 空间、微信、相册里的数字资产收拢、归档、随时可查。以后还会有别的服务，都会长在这里。
+            目前只有一项服务：把你从 QQ、微信、相册里导出的资料，整理成一份自己保管、自己查的档案。别的以后再说。
           </p>
           <div className="hero-actions">
             <Link to={{ pathname: '/', hash: '#service' }} className="btn btn-primary">
-              了解长生存档
+              看看这项服务
             </Link>
             <Link to="/pricing" className="btn btn-outline">
-              查看定价
+              看价格
             </Link>
           </div>
           <ul className="hero-badges">
-            <li>仅处理本人合法导出的数据</li>
-            <li>不代登录 · 不托管密码</li>
-            <li>演示检索纯本地运行</li>
+            <li>只处理你本人导出的数据</li>
+            <li>不代登录 · 不要密码</li>
+            <li>检索演示只在你浏览器里跑</li>
           </ul>
         </div>
       </section>
@@ -32,27 +32,21 @@ export default function Home() {
       {/* 我们的服务 */}
       <section className="section section-alt" id="service">
         <div className="container">
-          <h2 className="section-title">我们的服务</h2>
+          <h2 className="section-title">目前只有一项服务</h2>
           <article className="card service-card">
             <div className="service-head">
               <h3>长生存档</h3>
               <ul className="service-tags">
-                <li className="tag tag-service">
-                  归仓<em>收集</em>
-                </li>
-                <li className="tag tag-service">
-                  存档<em>归档</em>
-                </li>
-                <li className="tag tag-service">
-                  便查<em>检索</em>
-                </li>
+                <li className="tag tag-service">收集</li>
+                <li className="tag tag-service">归档</li>
+                <li className="tag tag-service">检索</li>
               </ul>
             </div>
             <p>
-              把你在各平台的数字资产收拢成一份完整档案，本地全文检索，关键词、时间、人物都能找到。也用于数字遗产的整理与交接。
+              把你导出的照片、聊天记录、文档，按时间和来源收拾成一套目录，附一份清单和说明。整理完再做全文检索：输入关键词，翻回具体那一句、那一张。人去世以后家属整理留下的账号数据，也走这套流程。
             </p>
           </article>
-          <p className="service-note">更多服务在准备中，会先在这里发布。</p>
+          <p className="service-note">第二项服务还没定，定了就写这页。</p>
         </div>
       </section>
 
@@ -61,7 +55,7 @@ export default function Home() {
         <div className="container">
           <h2 className="section-title">长生存档支持的数据</h2>
           <p className="section-desc">
-            以下为第一版规划覆盖的类型。实际可导出的字段与完整性，以各平台官方功能为准；未列出的平台可在咨询时确认。
+            第一版先覆盖这四类。具体能导出哪些字段，取决于平台后台给你什么——平台不给的，谁都拿不到。
           </p>
           <div className="card-grid">
             {DATA_TYPES.map((item) => (
@@ -81,7 +75,7 @@ export default function Home() {
       <section className="section section-alt">
         <div className="container">
           <h2 className="section-title">长生存档怎么交付</h2>
-          <p className="section-desc">先确认可行性与报价，再由你本人完成官方导出，最后进入整理、检索与备份。</p>
+          <p className="section-desc">先聊清楚能不能做、大概多少钱；然后你自己去平台导出；导出之后，整理、检索、备份这些活我来干。</p>
           <ol className="steps">
             {PROCESS_STEPS.map((s) => (
               <li className="step" key={s.step}>
@@ -97,10 +91,9 @@ export default function Home() {
       {/* 便查演示 */}
       <section className="section" id="demo">
         <div className="container">
-          <h2 className="section-title">便查服务：先体验本地检索</h2>
+          <h2 className="section-title">先试试本地检索</h2>
           <p className="section-desc">
-            归档之后，最常见的需求是「记得有过某句话、某张照片，但找不到在哪」。下面是一个可直接试用的
-            纯前端演示：导入你自己的文本或 JSON，在浏览器内完成关键词匹配。
+            归档之后最常遇到的情况是：记得有过那么一句话、那么一张照片，就是找不到在哪。下面这个演示不用上传，导入你自己的文本或 JSON，在你自己的浏览器里直接搜。
           </p>
           <SearchDemo />
         </div>
@@ -109,7 +102,7 @@ export default function Home() {
       {/* 隐私与边界 */}
       <section className="section section-alt">
         <div className="container">
-          <h2 className="section-title">隐私、合规与边界</h2>
+          <h2 className="section-title">做什么，不做什么</h2>
           <div className="two-col">
             <div className="panel">
               <h3>我们做什么</h3>
@@ -149,7 +142,7 @@ export default function Home() {
       <section className="cta-band">
         <div className="container cta-inner">
           <h2>不确定数据能不能导出？先花 50 元做一次需求咨询。</h2>
-          <p>我们会帮你判断数据类型、导出可行性、整理工作量与交付形式，再决定是否开始。</p>
+          <p>先判断能不能做、工作量多大、怎么交付，再决定要不要开始。</p>
           <div className="hero-actions">
             <Link to="/pricing#consult" className="btn btn-light">
               预约 1 对 1 咨询

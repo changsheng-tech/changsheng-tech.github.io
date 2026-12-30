@@ -134,7 +134,7 @@ export default function SearchDemo() {
         <span className="tag tag-demo">演示原型</span>
         <p>
           以下检索完全在你的浏览器本地运行，文件不会上传到任何服务器。仅支持文本 / JSON 的简单关键词匹配，
-          不是正式的全文检索引擎；正式的「便查服务」形态与交付方式待确认。
+          只是演示，不是正式的全文检索引擎。正式交付成什么样，还没定。
         </p>
       </div>
 
