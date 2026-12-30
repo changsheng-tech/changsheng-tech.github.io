@@ -2,9 +2,7 @@
 // 注意：未确认的价格一律使用占位符，不要编造具体金额、案例、数据量或成功率。
 
 export const CONTACT = {
-  // 咨询方式为占位，请替换为真实的微信/邮箱/表单链接。
-  wechat: '待补充（请替换为你的微信号或企业微信链接）',
-  email: 'hello@example.com',
+  email: '942101897@qq.com',
   consultPrice: 50
 }
 

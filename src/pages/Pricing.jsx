@@ -42,11 +42,7 @@ export default function Pricing() {
               </ul>
             </div>
             <div className="consult-side">
-              <p className="consult-note">
-                联系方式：{CONTACT.wechat}
-                <br />
-                邮箱：{CONTACT.email}
-              </p>
+              <p className="consult-note">邮箱：{CONTACT.email}</p>
               <a
                 className="btn btn-primary btn-block"
                 href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('数据归档需求咨询')}`}
@@ -54,7 +50,7 @@ export default function Pricing() {
                 发邮件预约咨询
               </a>
               <p className="form-hint">
-                联系方式为占位，请替换为真实渠道；咨询前请勿发送账号密码、验证码或完整隐私数据。
+                咨询前别发账号密码、验证码，也别把完整隐私数据先发过来。
               </p>
             </div>
           </div>
