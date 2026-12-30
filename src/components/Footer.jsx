@@ -13,7 +13,8 @@ export default function Footer() {
           <div className="footer-links">
             <strong>页面</strong>
             <Link to="/">首页</Link>
-            <Link to="/pricing">定价与服务</Link>
+            <Link to="/archive">长生存档</Link>
+            <Link to="/pricing">定价</Link>
             <Link to="/pricing#faq">常见问题</Link>
           </div>
         </div>

@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
-import SearchDemo from '../components/SearchDemo.jsx'
-import { DATA_TYPES, PROCESS_STEPS, BACKUP_PRINCIPLE } from '../data/content.js'
+import { WHY_POINTS, VISION } from '../data/content.js'
 
 export default function Home() {
   return (
@@ -9,16 +8,16 @@ export default function Home() {
       <section className="hero">
         <div className="container hero-inner">
           <p className="eyebrow">长生科技</p>
-          <h1>你的数据归你，我们只负责整理。</h1>
+          <h1>账号是你的，数据不一定是你的。</h1>
           <p className="hero-sub">
-            目前只有一项服务：把你从 QQ、微信、相册里导出的资料，整理成一份自己保管、自己查的档案。别的以后再说。
+            平台会关停、会改规则、会清数据。关的那天，你存在上面的照片和文字就没了。长生科技做的事是：把这些东西拿回你自己手里，存成一份能打开、能查、能传下去的档案。
           </p>
           <div className="hero-actions">
-            <Link to={{ pathname: '/', hash: '#service' }} className="btn btn-primary">
-              看看这项服务
+            <Link to="/archive" className="btn btn-primary">
+              看看长生存档
             </Link>
-            <Link to="/pricing" className="btn btn-outline">
-              看价格
+            <Link to="/pricing#consult" className="btn btn-outline">
+              50 元问一次
             </Link>
           </div>
           <ul className="hero-badges">
@@ -29,111 +28,59 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 我们的服务 */}
-      <section className="section section-alt" id="service">
+      {/* 为什么做这件事 */}
+      <section className="section" id="why">
         <div className="container">
-          <h2 className="section-title">目前只有一项服务</h2>
-          <article className="card service-card">
-            <div className="service-head">
-              <h3>长生存档</h3>
-              <ul className="service-tags">
-                <li className="tag tag-service">收集</li>
-                <li className="tag tag-service">归档</li>
-                <li className="tag tag-service">检索</li>
-              </ul>
-            </div>
-            <p>
-              把你导出的照片、聊天记录、文档，按时间和来源收拾成一套目录，附一份清单和说明。整理完再做全文检索：输入关键词，翻回具体那一句、那一张。人去世以后家属整理留下的账号数据，也走这套流程。
-            </p>
-          </article>
-          <p className="service-note">第二项服务还没定，定了就写这页。</p>
-        </div>
-      </section>
-
-      {/* 支持的数据类型 */}
-      <section className="section">
-        <div className="container">
-          <h2 className="section-title">长生存档支持的数据</h2>
-          <p className="section-desc">
-            第一版先覆盖这四类。具体能导出哪些字段，取决于平台后台给你什么——平台不给的，谁都拿不到。
-          </p>
-          <div className="card-grid">
-            {DATA_TYPES.map((item) => (
-              <article className="card" key={item.title}>
-                <div className="card-icon" aria-hidden="true">
-                  {item.icon}
-                </div>
+          <h2 className="section-title">为什么做这件事</h2>
+          <p className="section-desc">下面四件事都是真实发生过的，不是假设。</p>
+          <ol className="why-list">
+            {WHY_POINTS.map((item) => (
+              <li key={item.title}>
                 <h3>{item.title}</h3>
-                <p>{item.desc}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 服务流程 */}
-      <section className="section section-alt">
-        <div className="container">
-          <h2 className="section-title">长生存档怎么交付</h2>
-          <p className="section-desc">先聊清楚能不能做、大概多少钱；然后你自己去平台导出；导出之后，整理、检索、备份这些活我来干。</p>
-          <ol className="steps">
-            {PROCESS_STEPS.map((s) => (
-              <li className="step" key={s.step}>
-                <span className="step-num">{s.step}</span>
-                <h3>{s.title}</h3>
-                <p>{s.desc}</p>
+                <p>{item.body}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      {/* 便查演示 */}
-      <section className="section" id="demo">
+      {/* 现在在做的事 */}
+      <section className="section section-alt">
         <div className="container">
-          <h2 className="section-title">先试试本地检索</h2>
-          <p className="section-desc">
-            归档之后最常遇到的情况是：记得有过那么一句话、那么一张照片，就是找不到在哪。下面这个演示不用上传，导入你自己的文本或 JSON，在你自己的浏览器里直接搜。
-          </p>
-          <SearchDemo />
+          <h2 className="section-title">现在在做的事</h2>
+          <p className="section-desc">只有一件。</p>
+          <article className="card service-card">
+            <div className="service-head">
+              <h3>长生存档</h3>
+            </div>
+            <p>
+              把你从平台导出的数据整理成一套统一的目录，附一份清单和说明；整理完做本地全文检索，输入关键词能翻回那一句、那一张。数据整理好就交还给你，存在你自己的硬盘上。
+            </p>
+            <p className="service-note">不收走数据、不托管密码、不代登录。</p>
+            <Link to="/archive" className="card-link">
+              了解长生存档
+            </Link>
+          </article>
+          <p className="service-note">做到能稳定交付、能交给你自己用，再谈第二件。</p>
         </div>
       </section>
 
-      {/* 隐私与边界 */}
-      <section className="section section-alt">
+      {/* 想做到什么 */}
+      <section className="section">
         <div className="container">
-          <h2 className="section-title">做什么，不做什么</h2>
-          <div className="two-col">
-            <div className="panel">
-              <h3>我们做什么</h3>
-              <ul className="check-list">
-                <li>协助你通过平台官方渠道导出本人数据，并规划整理结构。</li>
-                <li>提供分类、命名、去重、完整性校验与备份介质建议。</li>
-                <li>提供归档后的本地检索方案与使用说明。</li>
-              </ul>
-            </div>
-            <div className="panel panel-warn">
-              <h3>我们不做什么</h3>
-              <ul className="cross-list">
-                <li>不提供代登录、账号密码托管、验证码代收。</li>
-                <li>不提供破解、绕过平台限制、自动抓取或导出他人数据的能力。</li>
-                <li>不承诺账号可继承、可恢复或平台一定允许导出。</li>
-              </ul>
-            </div>
-          </div>
-          <div className="principle">
-            <h3>备份建议：3-2-1 原则</h3>
-            <div className="principle-grid">
-              {BACKUP_PRINCIPLE.map((p) => (
-                <div className="principle-item" key={p.num}>
-                  <span className="principle-num">{p.num}</span>
-                  <div>
-                    <strong>{p.title}</strong>
-                    <p>{p.desc}</p>
-                  </div>
-                </div>
+          <h2 className="section-title">想做到什么</h2>
+          <div className="vision">
+            <p className="vision-lead">{VISION.lead}</p>
+            <ol className="vision-ladder">
+              {VISION.items.map((item) => (
+                <li key={item.word}>
+                  <strong>{item.word}</strong>
+                  <span className="vision-ladder-title">{item.title}</span>
+                  <p>{item.body}</p>
+                </li>
               ))}
-            </div>
+            </ol>
+            <p className="vision-closer">{VISION.closer}</p>
           </div>
         </div>
       </section>
@@ -141,14 +88,14 @@ export default function Home() {
       {/* CTA */}
       <section className="cta-band">
         <div className="container cta-inner">
-          <h2>不确定数据能不能导出？先花 50 元做一次需求咨询。</h2>
-          <p>先判断能不能做、工作量多大、怎么交付，再决定要不要开始。</p>
+          <h2>不确定你的数据能不能导出来？</h2>
+          <p>花 50 元问一次，先判断能不能做、多大量、多少钱，再决定要不要开始。</p>
           <div className="hero-actions">
             <Link to="/pricing#consult" className="btn btn-light">
-              预约 1 对 1 咨询
+              预约咨询
             </Link>
             <Link to="/pricing" className="btn btn-outline-light">
-              查看套餐与介质建议
+              看定价
             </Link>
           </div>
         </div>

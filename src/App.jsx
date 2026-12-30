@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
+import Archive from './pages/Archive.jsx'
 import Pricing from './pages/Pricing.jsx'
 
 function ScrollToTop() {
@@ -32,6 +33,7 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/archive" element={<Archive />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="*" element={<Home />} />
         </Routes>

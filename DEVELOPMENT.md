@@ -74,7 +74,7 @@ changsheng-tech.github.io/
 ├── public/brand/                 # 品牌资产，勿改
 ├── public/favicon-*.png · .nojekyll
 ├── src/components/               # Navbar / Footer / SearchDemo
-├── src/pages/                    # Home / Pricing
+├── src/pages/                    # Home（公司主页）/ Archive（长生存档）/ Pricing
 ├── src/data/content.js           # 文案、价格占位、介质、FAQ
 ├── src/styles.css
 ├── index.html

@@ -15,8 +15,11 @@ export default function Navbar() {
           <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
             首页
           </NavLink>
+          <NavLink to="/archive" className={({ isActive }) => (isActive ? 'active' : '')}>
+            长生存档
+          </NavLink>
           <NavLink to="/pricing" className={({ isActive }) => (isActive ? 'active' : '')}>
-            定价与服务
+            定价
           </NavLink>
           <Link to="/pricing#consult" className="nav-cta">
             50 元咨询
