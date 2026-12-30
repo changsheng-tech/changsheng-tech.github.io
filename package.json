@@ -1,0 +1,21 @@
+{
+  "name": "changsheng-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "长生科技 · 长生存档 —— 个人数据归档与第一代互联网民数字遗产整理服务（Vite + React，部署 GitHub Pages）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
