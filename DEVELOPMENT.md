@@ -74,8 +74,9 @@ changsheng-tech.github.io/
 ├── public/brand/                 # 品牌资产，勿改
 ├── public/favicon-*.png · .nojekyll
 ├── src/components/               # Navbar / Footer / SearchDemo
-├── src/pages/                    # Home（公司主页）/ Archive（长生存档）/ Pricing
-├── src/data/content.js           # 文案、价格占位、介质、FAQ
+├── src/pages/                    # Home（公司主页）/ Archive（数据归档）/ Pricing
+├── src/data/content.js           # 文案、套餐占位、介质、FAQ
+├── src/data/archive.js           # 数据归档页配置：类目、状态、价格、系数
 ├── src/styles.css
 ├── index.html
 ├── vite.config.js

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import {
   CONTACT,
-  PACKAGES,
   STORAGE_MEDIA,
   FAQS,
   DISCLAIMER
@@ -17,9 +16,9 @@ export default function Pricing() {
       <section className="page-head">
         <div className="container">
           <p className="eyebrow">定价与服务</p>
-          <h1>长生存档 · 定价</h1>
+          <h1>数据归档 · 定价</h1>
           <p className="section-desc">
-            价格只对应长生存档这一项服务。套餐金额暂未定，要看你数据量、导出难度和交付形式；咨询费固定
+            价格只对应数据归档这一项服务。套餐金额暂未定，要看你数据量、导出难度和交付形式；咨询费固定
             <strong> ¥{CONTACT.consultPrice}/次</strong>，不含实际整理。
           </p>
         </div>
@@ -57,23 +56,16 @@ export default function Pricing() {
         </div>
       </section>
 
-      {/* 套餐占位 */}
+      {/* 价格怎么算 */}
       <section className="section section-alt">
         <div className="container">
-          <h2 className="section-title">按平台 / 数据类型的归档套餐</h2>
+          <h2 className="section-title">价格怎么算</h2>
           <p className="section-desc">
-            金额还没定。同一类数据，照片两千张和两万张不是一回事，含不含视频、要不要结构化字段，价格差很多。
+            具体价格在数据归档页勾选后估算，按类目、数据量、交付路线和你自己的经济情况算，这里不列固定套餐。
           </p>
-          <div className="card-grid pricing-grid">
-            {PACKAGES.map((p) => (
-              <article className="card price-card" key={p.id}>
-                <h3>{p.name}</h3>
-                <p className="price">{p.price}</p>
-                <p className="price-scope">{p.scope}</p>
-                <p className="price-note">{p.note}</p>
-              </article>
-            ))}
-          </div>
+          <Link to="/archive" className="btn btn-primary">
+            去算一份估算
+          </Link>
         </div>
       </section>
 

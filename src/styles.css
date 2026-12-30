@@ -1133,6 +1133,392 @@ mark {
   margin: 14px 0 0;
 }
 
+/* ---------- 数据归档：配置器 ---------- */
+.cfg-step {
+  margin-top: 36px;
+}
+
+.cfg-step-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: 1.12rem;
+}
+
+.cfg-step-num {
+  flex: none;
+  min-width: 14px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--seal-red);
+}
+
+.cfg-step-hint {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.cfg-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.cfg-card {
+  position: relative;
+  display: block;
+  padding: 14px 16px 14px 44px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.cfg-card input {
+  position: absolute;
+  left: 16px;
+  top: 17px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--seal-red);
+  cursor: pointer;
+}
+
+.cfg-card.is-checked {
+  border-color: var(--seal-red);
+  box-shadow: 0 0 0 1px var(--seal-red);
+}
+
+.cfg-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cfg-card-name {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.cfg-badge {
+  flex: none;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.cfg-badge-auto {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+}
+
+.cfg-badge-manual {
+  background: var(--line);
+  color: var(--ink-soft);
+}
+
+.cfg-badge-none {
+  border: 1px solid var(--seal-red);
+  color: var(--seal-red);
+  background: transparent;
+}
+
+.cfg-card-provide {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.cfg-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cfg-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.94rem;
+  cursor: pointer;
+}
+
+.cfg-option input {
+  accent-color: var(--seal-red);
+  cursor: pointer;
+}
+
+.cfg-option.is-checked {
+  border-color: var(--seal-red);
+  color: var(--seal-red);
+  font-weight: 700;
+}
+
+.cfg-routes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.cfg-route {
+  display: block;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.cfg-route input {
+  margin-right: 8px;
+  accent-color: var(--seal-red);
+  cursor: pointer;
+}
+
+.cfg-route.is-checked {
+  border-color: var(--seal-red);
+  box-shadow: 0 0 0 1px var(--seal-red);
+}
+
+.cfg-route-head {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cfg-route-name {
+  font-weight: 700;
+}
+
+.cfg-route-factor {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.cfg-route-period {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--primary-dark);
+}
+
+.cfg-route-desc {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.cfg-econ-note {
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.cfg-result {
+  margin-top: 40px;
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.cfg-result-title {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.cfg-empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+.cfg-warn {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--warn-line);
+  border-radius: 10px;
+  background: var(--warn-bg);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.cfg-summary-line {
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.cfg-subtotals {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cfg-subtotals li {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 0.94rem;
+}
+
+.cfg-subtotal {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.cfg-subtotal-note {
+  margin-left: 4px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.cfg-total {
+  margin: 18px 0 6px;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.cfg-total strong {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--seal-red);
+}
+
+.cfg-total-note {
+  max-width: 760px;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.cfg-blocks {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.cfg-block h4 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  color: var(--primary-dark);
+}
+
+.cfg-block p {
+  margin: 0;
+}
+
+.cfg-list {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.cfg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cfg-fineprint {
+  margin: 20px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ---------- 数据归档：成品示例 ---------- */
+.cfg-sample {
+  margin-top: 26px;
+}
+
+.cfg-sample h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.cfg-tree {
+  margin: 0;
+  padding: 18px 20px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  white-space: pre;
+}
+
+.cfg-sample-note {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.cfg-table td:nth-child(1),
+.cfg-table td:nth-child(2),
+.cfg-table td:nth-child(5) {
+  white-space: nowrap;
+}
+
+.cfg-hash {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.cfg-search {
+  display: flex;
+  align-items: center;
+  max-width: 520px;
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.95rem;
+}
+
+.cfg-search-hits {
+  display: grid;
+  gap: 8px;
+  max-width: 760px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cfg-search-hits li {
+  padding: 10px 14px;
+  border-left: 3px solid var(--seal-red);
+  background: var(--surface);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 820px) {
   .demo-upload {
@@ -1198,5 +1584,41 @@ mark {
 
   .demo-search-row {
     flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .cfg-items {
+    grid-template-columns: 1fr;
+  }
+
+  .cfg-routes {
+    grid-template-columns: 1fr;
+  }
+
+  .cfg-card {
+    padding-left: 40px;
+  }
+
+  .cfg-card input {
+    left: 14px;
+  }
+
+  .cfg-result {
+    padding: 20px 18px;
+  }
+
+  .cfg-total strong {
+    font-size: 1.7rem;
+  }
+
+  .cfg-subtotals li {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .cfg-tree {
+    padding: 14px 16px;
+    font-size: 0.78rem;
   }
 }

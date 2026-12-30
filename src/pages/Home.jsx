@@ -14,7 +14,7 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <Link to="/archive" className="btn btn-primary">
-              看看长生存档
+              看看数据归档
             </Link>
             <Link to="/pricing#consult" className="btn btn-outline">
               50 元问一次
@@ -51,14 +51,14 @@ export default function Home() {
           <p className="section-desc">只有一件。</p>
           <article className="card service-card">
             <div className="service-head">
-              <h3>长生存档</h3>
+              <h3>数据归档</h3>
             </div>
             <p>
               把你从平台导出的数据整理成一套统一的目录，附一份清单和说明；整理完做本地全文检索，输入关键词能翻回那一句、那一张。数据整理好就交还给你，存在你自己的硬盘上。
             </p>
             <p className="service-note">不收走数据、不托管密码、不代登录。</p>
             <Link to="/archive" className="card-link">
-              了解长生存档
+              了解数据归档
             </Link>
           </article>
           <p className="service-note">做到能稳定交付、能交给你自己用，再谈第二件。</p>

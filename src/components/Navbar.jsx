@@ -16,7 +16,7 @@ export default function Navbar() {
             首页
           </NavLink>
           <NavLink to="/archive" className={({ isActive }) => (isActive ? 'active' : '')}>
-            长生存档
+            数据归档
           </NavLink>
           <NavLink to="/pricing" className={({ isActive }) => (isActive ? 'active' : '')}>
             定价
