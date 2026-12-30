@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import SearchDemo from '../components/SearchDemo.jsx'
-import { DATA_TYPES, PROCESS_STEPS, BACKUP_PRINCIPLE, CONTACT } from '../data/content.js'
+import { DATA_TYPES, PROCESS_STEPS, BACKUP_PRINCIPLE } from '../data/content.js'
 
 export default function Home() {
   return (
@@ -8,22 +8,17 @@ export default function Home() {
       {/* Hero */}
       <section className="hero">
         <div className="container hero-inner">
-          <p className="eyebrow">个人数据归档 · 数字遗产整理</p>
-          <h1>
-            把一代人的数字记忆，
-            <br />
-            安全地留下来。
-          </h1>
+          <p className="eyebrow">长生科技</p>
+          <h1>把普通人的数字生活，长期地照顾好。</h1>
           <p className="hero-sub">
-            QQ 空间相册、空间说说、微信聊天记录与文件、个人相册……把散落在各个平台的资料，
-            按时间、人物和主题整理成可检索、可备份、可传承的个人档案。
+            第一个服务「长生存档」：把你散在 QQ 空间、微信、相册里的数字资产收拢、归档、随时可查。以后还会有别的服务，都会长在这里。
           </p>
           <div className="hero-actions">
-            <Link to="/pricing#consult" className="btn btn-primary">
-              1 对 1 需求咨询 · ¥{CONTACT.consultPrice}/次
+            <Link to={{ pathname: '/', hash: '#service' }} className="btn btn-primary">
+              了解长生存档
             </Link>
             <Link to="/pricing" className="btn btn-outline">
-              查看定价与服务
+              查看定价
             </Link>
           </div>
           <ul className="hero-badges">
@@ -34,10 +29,37 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 我们的服务 */}
+      <section className="section section-alt" id="service">
+        <div className="container">
+          <h2 className="section-title">我们的服务</h2>
+          <article className="card service-card">
+            <div className="service-head">
+              <h3>长生存档</h3>
+              <ul className="service-tags">
+                <li className="tag tag-service">
+                  归仓<em>收集</em>
+                </li>
+                <li className="tag tag-service">
+                  存档<em>归档</em>
+                </li>
+                <li className="tag tag-service">
+                  便查<em>检索</em>
+                </li>
+              </ul>
+            </div>
+            <p>
+              把你在各平台的数字资产收拢成一份完整档案，本地全文检索，关键词、时间、人物都能找到。也用于数字遗产的整理与交接。
+            </p>
+          </article>
+          <p className="service-note">更多服务在准备中，会先在这里发布。</p>
+        </div>
+      </section>
+
       {/* 支持的数据类型 */}
       <section className="section">
         <div className="container">
-          <h2 className="section-title">可以整理哪些数据</h2>
+          <h2 className="section-title">长生存档支持的数据</h2>
           <p className="section-desc">
             以下为第一版规划覆盖的类型。实际可导出的字段与完整性，以各平台官方功能为准；未列出的平台可在咨询时确认。
           </p>
@@ -58,7 +80,7 @@ export default function Home() {
       {/* 服务流程 */}
       <section className="section section-alt">
         <div className="container">
-          <h2 className="section-title">服务流程</h2>
+          <h2 className="section-title">长生存档怎么交付</h2>
           <p className="section-desc">先确认可行性与报价，再由你本人完成官方导出，最后进入整理、检索与备份。</p>
           <ol className="steps">
             {PROCESS_STEPS.map((s) => (

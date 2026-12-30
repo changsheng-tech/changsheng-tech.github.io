@@ -17,7 +17,8 @@ export default function Pricing() {
       <section className="page-head">
         <div className="container">
           <p className="eyebrow">定价与服务</p>
-          <h1>咨询、归档套餐与存储介质建议</h1>
+          <h1>长生存档 · 定价</h1>
+          <p className="section-desc">以下价格仅针对「长生存档」这一个服务。</p>
           <p className="section-desc">
             以下套餐价格为占位，需根据数据量、导出难度与交付形式确认后填写。咨询费为固定的
             <strong> ¥{CONTACT.consultPrice}/次</strong>，咨询不包含实际整理操作。
